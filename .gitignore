@@ -1,0 +1,26 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/rtm_demo.db
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Node
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.env*.local
+
+# Xcode / Swift
+patient-app/**/*.xcodeproj/
+patient-app/**/DerivedData/
+patient-app/**/*.xcworkspace/
+patient-app/**/.build/
+*.DS_Store
+
+# macOS
+.DS_Store
+**/.DS_Store

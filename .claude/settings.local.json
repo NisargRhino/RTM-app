@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:8000/patients/1/billing-summary)",
+      "Bash(python3 -m json.tool)",
+      "Bash(npx create-next-app@latest dashboard --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(curl -s -X POST http://localhost:8000/checkins/ -H 'Content-Type: application/json' -d '{\"patient_id\":2,\"checkin_date\":\"2026-04-06\",\"pain_score\":4,\"exercises_completed\":true,\"symptoms\":\"Feeling stronger\",\"steps\":4200,\"heart_rate_avg\":72.5,\"active_energy_kcal\":310,\"exercise_minutes\":35,\"distance_km\":3.1,\"sleep_hours\":7.2}')",
+      "Bash(curl -s http://localhost:8000/patients/3/billing-summary)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8000/health)",
+      "Bash(open:*)",
+      "Bash(xcodegen --version)",
+      "Bash(brew install:*)",
+      "Bash(xcodegen generate:*)",
+      "Bash(mdfind \"kMDItemKind == 'Application'\")",
+      "Bash(ipconfig getifaddr:*)"
+    ]
+  }
+}
